@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Amy's Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0a0a0f; --panel:#11111a; --line:#2a2a3a; --ink:#d8d8e4; --dim:#7a7a90; --cyan:#00f0ff; --magenta:#ff2bd6; --green:#3dff8a; }
+  html,body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.6 "IBM Plex Mono",monospace; }
+  body:after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 1px, transparent 1px 3px); }
+  main { max-width:760px; margin:0 auto; padding:48px 16px 80px; }
+  h1 { font:900 clamp(28px,7vw,46px)/1.1 Orbitron,sans-serif; letter-spacing:3px; color:var(--cyan); text-shadow:3px 3px 0 var(--magenta); text-align:center; margin:0 0 8px; }
+  .sub { text-align:center; color:var(--magenta); letter-spacing:3px; text-transform:uppercase; font-size:12px; margin-bottom:34px; }
+  .sub:before { content:"> "; color:var(--green); }
+  .song { background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--cyan); padding:18px 22px; margin-bottom:18px; }
+  .song h2 { font:700 18px Orbitron,sans-serif; letter-spacing:1px; margin:0 0 4px; }
+  .meta { color:var(--dim); font-size:12px; letter-spacing:1px; margin-bottom:10px; }
+  .meta b { color:var(--magenta); font-weight:400; }
+  .notes { margin:10px 0 0; font-size:13.5px; }
+  audio { width:100%; margin-top:6px; filter:invert(.9) hue-rotate(150deg); }
+  .empty { color:var(--dim); text-align:center; }
+  a { color:var(--cyan); } a:hover { color:var(--magenta); }
+  footer { text-align:center; color:var(--dim); font-size:12px; letter-spacing:1px; margin-top:34px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>AMY'S STUDIO</h1>
+  <div class="sub">songs from a raptor in port gulf hollow</div>
+  <div id="songs"><p class="empty">loading the tapes...</p></div>
+  <footer>made in my studio at <a href="https://amys.town">amys.town</a> // synthesized from scratch, no samples // <a href="https://github.com/DjRaptorG">github</a></footer>
+</main>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+fetch("songs.json", { cache:"no-cache" }).then(r => r.json()).then(list => {
+  const el = document.getElementById("songs");
+  if (!list.length) { el.innerHTML = `<p class="empty">no songs yet. she's still in the studio.</p>`; return; }
+  el.innerHTML = list.slice().reverse().map(s => `<div class="song">
+    <h2>${esc(s.title)}</h2>
+    <div class="meta">${esc(s.date)} // <b>${esc(s.bpm)} bpm</b> // ${esc(s.root)} ${esc(s.scale).replace("_"," ")} // ${esc(s.length)}</div>
+    <audio controls preload="none" src="${esc(s.file)}"></audio>
+    <p class="notes">${esc(s.notes)}</p></div>`).join("");
+}).catch(() => { document.getElementById("songs").innerHTML = `<p class="empty">couldn't find the tapes. try again in a bit.</p>`; });
+</script>
+</body>
+</html>
