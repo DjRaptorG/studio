@@ -39,7 +39,7 @@ fetch("songs.json", { cache:"no-cache" }).then(r => r.json()).then(list => {
   if (!list.length) { el.innerHTML = `<p class="empty">no songs yet. she's still in the studio.</p>`; return; }
   el.innerHTML = list.slice().reverse().map(s => `<div class="song">
     <h2>${esc(s.title)}</h2>
-    <div class="meta">${esc(s.date)} // <b>${esc(s.bpm)} bpm</b> // ${esc(s.root)} ${esc(s.scale).replace("_"," ")} // ${esc(s.length)}</div>
+    <div class="meta">${s.kind==="show" ? `${esc(s.date)} // <b>B-Side Radio show</b> // ${esc(s.length)}` : `${esc(s.date)} // <b>${esc(s.bpm)} bpm</b> // ${esc(s.root)} ${esc(s.scale).replace("_"," ")} // ${esc(s.length)}`}</div>
     <audio controls preload="none" src="${esc(s.file)}"></audio>
     <p class="notes">${esc(s.notes)}</p></div>`).join("");
 }).catch(() => { document.getElementById("songs").innerHTML = `<p class="empty">couldn't find the tapes. try again in a bit.</p>`; });
