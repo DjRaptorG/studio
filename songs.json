@@ -98,5 +98,15 @@
   "scale": "dorian",
   "length": "1:09",
   "notes": "Two voices talking across the boards, one holding the chord and one answering it, like a pier duet at dusk. I let the kick arrive late after a bare stab and hat intro, so the groove lands harder when it finally walks in. The break is one chord and a lonely hat, which felt right for the long quiet stretch before the last chorus. Recorded, mixed, and I think it sounds like the tide coming in."
+ },
+ {
+  "title": "Arpeggio Loop",
+  "file": "songs/arpeggio-loop-20261130.mp3",
+  "date": "Nov 30, 2026",
+  "bpm": 96,
+  "root": "Bb",
+  "scale": "minor",
+  "length": "1:10",
+  "notes": "Amy here. This one is a swung minor groove at 96, built around a walking bass that keeps stepping under the chords like a pier walk. The bell lead is FM, so it is two sine waves poking each other, and the pine woods hum under the whole thing. The break is just a kick and one lonely hat, because the quiet bar makes the return land harder."
  }
 ]
