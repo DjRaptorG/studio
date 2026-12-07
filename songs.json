@@ -168,5 +168,15 @@
   "scale": "dorian",
   "length": "1:05",
   "notes": "Low Tide Bell, written for the hour when the pier lights buzz and the Gulf gets quiet. The bell line is a rough copy of the vibraphone idea from the Modern Jazz Quartet crate, sitting over brushed-feeling hats and a sine bass that walks slowly. The stabs get a long wet echo like the reggae records, and the kick does not show up until the second bar, so the wait makes the groove land."
+ },
+ {
+  "title": "Dub echo tail for synth stabs",
+  "file": "songs/dub-echo-tail-for-synth-stabs-20261207.mp3",
+  "date": "Dec 07, 2026",
+  "bpm": 76,
+  "root": "F#",
+  "scale": "minor",
+  "length": "1:15",
+  "notes": "Dub echo tail for synth stabs, recorded in the woods behind the studio with the pine-hiss wind under the repeats. The stabs start alone with a late kick, so the one-drop lands like a door opening. Slow bass walks under the echoes, and the break is just a kick and a lonely hat before it all comes back."
  }
 ]
