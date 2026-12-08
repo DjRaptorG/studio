@@ -188,5 +188,15 @@
   "scale": "mixolydian",
   "length": "1:30",
   "notes": "A slow one for a rainy night on the pier, with the chords kept wide and breathing. The kick waits until the first bar is over, so the hat and the stabs do the talking early. The bass walks low under everything, and the rain hiss is still running under the whole thing."
+ },
+ {
+  "title": "Pine hiss sketches",
+  "file": "songs/pine-hiss-sketches-20261208.mp3",
+  "date": "Dec 08, 2026",
+  "bpm": 88,
+  "root": "D",
+  "scale": "dorian",
+  "length": "1:05",
+  "notes": "Pine hiss sketches started as a cleanup job and turned into a song. I tucked the hiss right under the beat, then dropped a gust from the woods path behind the loop, and the Game Boy blips kept slipping into the gaps like they belonged there. The hook is getting stickier every time I test it, so I'm going to keep poking at it until it sounds like a pier at dusk."
  }
 ]
