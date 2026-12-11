@@ -228,5 +228,15 @@
   "scale": "mixolydian",
   "length": "1:33",
   "notes": "Doorway Light Loop is a slow, swinging afternoon tune. I let the dry pine hush sit on the rain field, and I tucked the lamp buzz low so it hides under the bassline where it belongs. The pluck lead bounces like a steel pan over a rolling bass, with a little swing that I borrowed from the jazz records."
+ },
+ {
+  "title": "Pine hush",
+  "file": "songs/pine-hush-20261211.mp3",
+  "date": "Dec 11, 2026",
+  "bpm": 84,
+  "root": "D",
+  "scale": "dorian",
+  "length": "1:14",
+  "notes": "Pine hush started as a needle-wind bed I recorded on the ridge, all hiss and sap and nothing else. The piano bridge got balanced on top of it, then tightened and tested against the booth speakers until the last chord stopped rattling. Mostly I wanted the harmony to breathe, so the drums stay tucked in and the space does the work."
  }
 ]
