@@ -238,5 +238,15 @@
   "scale": "dorian",
   "length": "1:14",
   "notes": "Pine hush started as a needle-wind bed I recorded on the ridge, all hiss and sap and nothing else. The piano bridge got balanced on top of it, then tightened and tested against the booth speakers until the last chord stopped rattling. Mostly I wanted the harmony to breathe, so the drums stay tucked in and the space does the work."
+ },
+ {
+  "title": "Woods Hiss",
+  "file": "songs/woods-hiss-20261212.mp3",
+  "date": "Dec 12, 2026",
+  "bpm": 118,
+  "root": "E",
+  "scale": "minor_pentatonic",
+  "length": "0:52",
+  "notes": "Woods Hiss is the pine and trestle song. I laid raccoon steps and trunk knocks under a long pine-wind swell, then let a glassy bell ring out over the top like something far off in the trees. The red-eyed winged thing is still in my notes, but this one is just the hiss, the wait, and the walk back to the pier."
  }
 ]
