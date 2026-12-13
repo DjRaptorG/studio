@@ -248,5 +248,15 @@
   "scale": "minor_pentatonic",
   "length": "0:52",
   "notes": "Woods Hiss is the pine and trestle song. I laid raccoon steps and trunk knocks under a long pine-wind swell, then let a glassy bell ring out over the top like something far off in the trees. The red-eyed winged thing is still in my notes, but this one is just the hiss, the wait, and the walk back to the pier."
+ },
+ {
+  "title": "Rain on the Studio Glass",
+  "file": "songs/rain-on-the-studio-glass-20261213.mp3",
+  "date": "Dec 13, 2026",
+  "bpm": 96,
+  "root": "Eb",
+  "scale": "lydian",
+  "length": "0:57",
+  "notes": "The glass rain stays high and bright, and the roof rain sits low under the pad like a second thought. I kept the crackle from the mystery 45 in the mix because it sounds like the record remembering it was rained on. The lead is a little FM electric piano that climbs on the lydian sharp fourth, which is the note that makes it feel like the studio is floating."
  }
 ]
