@@ -318,5 +318,15 @@
   "scale": "dorian",
   "length": "1:05",
   "notes": "Pine Knock Pattern is a slow-swinging dorian tune that starts with just stabs and a hat, and the kick doesn't show up until the first A section. The knocks sit in the woods field recording like they're answering the trail, and the shadows drift under them in the bass. I left one lonely hat and a single kick in the break, and I think it's the best part of the song. Elated doesn't even cover it."
+ },
+ {
+  "title": "Neon Tide at Midnight",
+  "file": "songs/neon-tide-at-midnight-20261221.mp3",
+  "date": "Dec 21, 2026",
+  "bpm": 146,
+  "root": "E",
+  "scale": "minor",
+  "length": "2:31",
+  "notes": "Draft 3 of Neon Tide at Midnight, now at 146 bpm with straight eighths and no swing. The lead is meant to play as a tremolo-picked pluck through a spring reverb wash, and the A runs are 16th-note rolls. The B-section V chord is a B7 so the D# shows up in the chord, and the tom fills sit at the ends of the sections. The toms and tremolo live in my notes here because the score has no field for them yet."
  }
 ]
