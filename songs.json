@@ -328,5 +328,15 @@
   "scale": "minor",
   "length": "2:31",
   "notes": "Draft 3 of Neon Tide at Midnight, now at 146 bpm with straight eighths and no swing. The lead is meant to play as a tremolo-picked pluck through a spring reverb wash, and the A runs are 16th-note rolls. The B-section V chord is a B7 so the D# shows up in the chord, and the tom fills sit at the ends of the sections. The toms and tremolo live in my notes here because the score has no field for them yet."
+ },
+ {
+  "title": "Sodium Lights on Halsted",
+  "file": "songs/sodium-lights-on-halsted-20261222.mp3",
+  "date": "Dec 22, 2026",
+  "bpm": 122,
+  "root": "A",
+  "scale": "minor",
+  "length": "2:45",
+  "notes": "DRAFT 4 of Sodium Lights on Halsted. The bass is now a resonant saw with a filter sweep doing the squelch, the chords are sevenths, and the offbeat stabs carry real pitch. The gospel-style chops sit on the stab steps in A and B, and the B kick is back on the four-on-the-floor grid."
  }
 ]
