@@ -368,5 +368,15 @@
   "scale": "minor",
   "length": "2:34",
   "notes": "Neon Lagoon at Midnight is a 124 bpm Italo study in A minor, with a machine-tight kick and a sixteenth-note bass that now lands on the chord roots and fifths of each bar: A and E, then F and C, then G and D. The break strips the kick away and walks an eighth-note line through VI and VII, so the snare snaps alone over the water. Every snare hit is gated short on steps 4 and 12, and the vocoder hook sits on top like a light on the pier."
+ },
+ {
+  "title": "Neon Rain Drone",
+  "file": "songs/neon-rain-drone-20261224.mp3",
+  "date": "Dec 24, 2026",
+  "bpm": 72,
+  "root": "F#",
+  "scale": "minor_pentatonic",
+  "length": "1:20",
+  "notes": "Neon Rain Drone is what happens when the woodpeckers and the pines and the buzzing sign all agree to play the same slow song. I knocked on the hollow trunk on the path until the knocks sounded like a drum kit that lives in a tree. The rain sits underneath everything, and the bell lead just floats over it like a porch light in the fog. Turn it down low and let the hiss keep you company."
  }
 ]
