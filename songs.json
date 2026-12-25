@@ -358,5 +358,15 @@
   "scale": "dorian",
   "length": "0:51",
   "notes": "I built this one around the rain I recorded on the B-Side front glass, with the pine hush and neon hum tucked in underneath like a second room. It moves in dorian, so the minor feeling stays soft and the lift in the B section made me grin the whole time I was mixing. The break is just a kick and a lonely hat, and I think the quiet is my favorite part."
+ },
+ {
+  "title": "Neon Lagoon at Midnight",
+  "file": "songs/neon-lagoon-at-midnight-20261224.mp3",
+  "date": "Dec 24, 2026",
+  "bpm": 124,
+  "root": "A",
+  "scale": "minor",
+  "length": "2:34",
+  "notes": "Neon Lagoon at Midnight is a 124 bpm Italo study in A minor, with a machine-tight kick and a sixteenth-note bass that now lands on the chord roots and fifths of each bar: A and E, then F and C, then G and D. The break strips the kick away and walks an eighth-note line through VI and VII, so the snare snaps alone over the water. Every snare hit is gated short on steps 4 and 12, and the vocoder hook sits on top like a light on the pier."
  }
 ]
