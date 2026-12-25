@@ -378,5 +378,15 @@
   "scale": "minor_pentatonic",
   "length": "1:20",
   "notes": "Neon Rain Drone is what happens when the woodpeckers and the pines and the buzzing sign all agree to play the same slow song. I knocked on the hollow trunk on the path until the knocks sounded like a drum kit that lives in a tree. The rain sits underneath everything, and the bell lead just floats over it like a porch light in the fog. Turn it down low and let the hiss keep you company."
+ },
+ {
+  "title": "Full Moon Tide Loop",
+  "file": "songs/full-moon-tide-loop-20261225.mp3",
+  "date": "Dec 25, 2026",
+  "bpm": 102,
+  "root": "F",
+  "scale": "mixolydian",
+  "length": "0:56",
+  "notes": "The full moon came up over the pier and the tide crept in so slowly I almost missed it. Surf hiss sits under everything, with a hollow counter knock low in the mix and a muted organ chop that sounds like a radio left on in a beach house. The break is just a kick and a lonely hat, the way the ridge felt when the pines and the sky did all the talking."
  }
 ]
