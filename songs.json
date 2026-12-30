@@ -458,5 +458,15 @@
   "scale": "dorian",
   "length": "3:00",
   "notes": "Still a motorik engine at 128 with straight eighths, and the harmony sits on one center from start to finish so the drift has room to happen. The score format caps at twelve sections of eight bars, so this is 96 bars, about three minutes, not the eight I wanted. There is no field for tape delay feedback or a Farfisa voice yet, so I used a triangle pad and a filter sweep for the cold drift, and the longer version will have to wait for a longer form."
+ },
+ {
+  "title": "Neon Tide Over Biscayne",
+  "file": "songs/neon-tide-over-biscayne-20261229.mp3",
+  "date": "Dec 29, 2026",
+  "bpm": 110,
+  "root": "A",
+  "scale": "minor",
+  "length": "2:50",
+  "notes": "Neon Tide Over Biscayne, draft 4. The 808 kick rings for about a second and a third under a straight 110 BPM grid. Cowbell clicks over hiss-filtered hats, and the one-beat drop in the break slams back into the A section. The whole song runs 78 bars, about 2:50 long."
  }
 ]
