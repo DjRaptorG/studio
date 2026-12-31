@@ -468,5 +468,15 @@
   "scale": "minor",
   "length": "2:50",
   "notes": "Neon Tide Over Biscayne, draft 4. The 808 kick rings for about a second and a third under a straight 110 BPM grid. Cowbell clicks over hiss-filtered hats, and the one-beat drop in the break slams back into the A section. The whole song runs 78 bars, about 2:50 long."
+ },
+ {
+  "title": "Rust Belt Halo Drift",
+  "file": "songs/rust-belt-halo-drift-20261230.mp3",
+  "date": "Dec 30, 2026",
+  "bpm": 92,
+  "root": "D",
+  "scale": "mixolydian",
+  "length": "2:47",
+  "notes": "Port Gulf Hollow at 92 BPM, a slow pier-day skank with the surf turned up under it. The drums are stiff and mechanical on purpose, while a wide triangle pad drifts over the top like the tide coming in. Watch for the filter sweeps in the B sections and the two-bar lead phrase in the break, which is my favorite part to play."
  }
 ]
