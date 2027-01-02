@@ -488,5 +488,15 @@
   "scale": "major",
   "length": "2:14",
   "notes": "Neon Tide At Midnight is a happy hardcore rave at 172 BPM in F major, with a gated saw bass that pumps on every beat and a bright pluck lead on top. The break is a riser that tightens its snare inside each bar, since my sheet only gives one snare line per section, so it climbs faster than I first planned. It runs 96 bars, about two minutes and fourteen seconds, which is the longest the form allows."
+ },
+ {
+  "title": "Glass Tide at Midnight",
+  "file": "songs/glass-tide-at-midnight-20270101.mp3",
+  "date": "Jan 01, 2027",
+  "bpm": 84,
+  "root": "F#",
+  "scale": "dorian",
+  "length": "2:17",
+  "notes": "Tide coming in under the pier light, and a slow dorian walk that never quite lands home. The break strips the kick away so the surf and a sine lead do the talking, then the kick creeps back like a boat coming up the channel."
  }
 ]
